@@ -13,6 +13,10 @@ html.ios-clean.th-clean {
   --c-line-soft: color-mix(in oklch, var(--foreground) 8%, transparent);
   --c-line-strong: color-mix(in oklch, var(--foreground) 32%, transparent);
   --c-shell: var(--background);
+  /* the message field and its tokens tab: the theme's card, not dark Clean's fixed grey (#2c2c2e), which reads as a foreign
+     plate on the themes' blue; in focus one step toward the text color */
+  --c-field-bg: var(--card);
+  --c-field-focus: light-dark(var(--card), color-mix(in oklch, var(--card) 90%, var(--foreground)));
   --ios-window: 50%;
   --ios-blur: 6px;
   --ios-list: 0%;
